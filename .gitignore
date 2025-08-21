@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+*.log
+
+.venv/
+venv/
+env/
+
+.ipynb_checkpoints/
+
+.DS_Store
+.idea/
+.vscode/
+
+*.zip
